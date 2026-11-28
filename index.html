@@ -57,6 +57,14 @@
   .row .when { font-size: 13px; color: var(--muted); }
   .row p { grid-column: 1 / -1; color: var(--muted); font-size: 15px; }
 
+  .pub h3 { font-size: 17px; line-height: 1.4; }
+  .pub h3 a { transition: color .2s; }
+  .pub h3 a:hover { color: var(--accent); }
+  .pub .arr { color: var(--muted); font-size: 14px; }
+  .pub p b { color: var(--ink); font-weight: 500; }
+  .pub p em { font-style: normal; font-size: 14px; }
+  .scholar { display: inline-block; margin-top: 24px; font-size: 13px; color: var(--accent); }
+  .scholar:hover { text-decoration: underline; }
   .stack { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
   .stack div { background: var(--bg); padding: 22px 24px; }
   .stack h4 { font-size: 12px; color: var(--accent); font-weight: 400; letter-spacing: .04em; margin-bottom: 8px; }
@@ -81,7 +89,7 @@
 <div class="wrap">
   <header class="top mono">
     <a href="#" class="logo">~/hatef</a>
-    <nav><a href="#about">about</a><a href="#work">work</a><a href="#stack">stack</a><a href="#contact">contact</a></nav>
+    <nav><a href="#about">about</a><a href="#work">work</a><a href="#publications">publications</a><a href="#stack">stack</a><a href="#contact">contact</a></nav>
   </header>
 
   <div class="hero">
@@ -118,8 +126,27 @@
     </div>
   </section>
 
+  <section id="publications">
+    <div class="label mono"><b>03</b> / publications</div>
+    <div>
+      <div class="row pub"><h3><a href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KdI47QgAAAAJ&citation_for_view=KdI47QgAAAAJ:ufrVoPGSRksC" target="_blank" rel="noopener">Sustainability in Agile Software Development: A Systematic Literature Review <span class="arr">↗</span></a></h3><span class="when mono">2026</span><p>L. Duboc, I. Brooks, J. Ventura, S. Betz, R. Chitchyan, D. Lammert, S. Oyedeji, et al.<br><em>ACM Transactions on Software Engineering and Methodology</em></p></div>
+      <div class="row pub"><h3><a href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KdI47QgAAAAJ&citation_for_view=KdI47QgAAAAJ:WF5omc3nYNoC" target="_blank" rel="noopener">Supporting sustainability design in agile software development <span class="arr">↗</span></a></h3><span class="when mono">2026</span><p><b>H. Shamshiri</b><br><em>Doctoral dissertation, LUT University</em></p></div>
+      <div class="row pub"><h3><a href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KdI47QgAAAAJ&citation_for_view=KdI47QgAAAAJ:eQOLeE2rZwMC" target="_blank" rel="noopener">Exploring Finnish software practitioners’ views on sustainability in agile software development <span class="arr">↗</span></a></h3><span class="when mono">2026</span><p><b>H. Shamshiri</b>, A. Tripathi, S. Oyedeji, J. Porras<br><em>Discover Sustainability</em></p></div>
+      <div class="row pub"><h3><a href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KdI47QgAAAAJ&citation_for_view=KdI47QgAAAAJ:Tyk-4Ss8FVUC" target="_blank" rel="noopener">Integrating sustainability into Scrum agile software development: an action research approach <span class="arr">↗</span></a></h3><span class="when mono">2024</span><p>S. Oyedeji, <b>H. Shamshiri</b>, M.O. Adisa, R. Capilla, R. Chitchyan<br><em>International Conference on Software Business (ICSOB)</em></p></div>
+      <div class="row pub"><h3><a href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KdI47QgAAAAJ&citation_for_view=KdI47QgAAAAJ:zYLM7Y9cAGgC" target="_blank" rel="noopener">Integrating sustainability concerns into agile software development process <span class="arr">↗</span></a></h3><span class="when mono">2024</span><p>S. Oyedeji, R. Chitchyan, M.O. Adisa, <b>H. Shamshiri</b><br><em>arXiv preprint 2407.17426</em></p></div>
+      <div class="row pub"><h3><a href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KdI47QgAAAAJ&citation_for_view=KdI47QgAAAAJ:IjCSPb-OGe4C" target="_blank" rel="noopener">Exploring the experiences of experts: sustainability in agile software development, insights from the Finnish software industry <span class="arr">↗</span></a></h3><span class="when mono">2024</span><p><b>H. Shamshiri</b>, A. Tripathi, S. Oyedeji, J. Porras<br><em>arXiv preprint 2407.06978</em></p></div>
+      <div class="row pub"><h3><a href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KdI47QgAAAAJ&citation_for_view=KdI47QgAAAAJ:UeHWp8X0CEIC" target="_blank" rel="noopener">Exploratory study on sustainability in agile software development <span class="arr">↗</span></a></h3><span class="when mono">2024</span><p>S. Oyedeji, <b>H. Shamshiri</b>, M.O. Adisa, J. Porras, B. Naqvi, D. Lammert<br><em>International Conference on Human-Centred Software Engineering (HCSE)</em></p></div>
+      <div class="row pub"><h3><a href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KdI47QgAAAAJ&citation_for_view=KdI47QgAAAAJ:2osOgNQ5qMEC" target="_blank" rel="noopener">A systematic mapping study of empirical research methods in software ecosystems <span class="arr">↗</span></a></h3><span class="when mono">2022</span><p>L. Abdullai, <b>H. Shamshiri</b>, H. Mahmud, M. Hamza, E. Aittamaa, J. Vuolasto, et al.<br><em>International Conference on Software Business (ICSOB)</em></p></div>
+      <div class="row pub"><h3><a href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KdI47QgAAAAJ&citation_for_view=KdI47QgAAAAJ:9yKSN-GCB0IC" target="_blank" rel="noopener">Software sustainability: academic understanding and industry perceptions <span class="arr">↗</span></a></h3><span class="when mono">2021</span><p>S. Oyedeji, <b>H. Shamshiri</b>, J. Porras, D. Lammert<br><em>International Conference on Software Business (ICSOB)</em></p></div>
+      <div class="row pub"><h3><a href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KdI47QgAAAAJ&citation_for_view=KdI47QgAAAAJ:u-x6o8ySG0sC" target="_blank" rel="noopener">Supporting sustainability design through agile software development <span class="arr">↗</span></a></h3><span class="when mono">2021</span><p><b>H. Shamshiri</b><br><em>Proceedings of EASE 2021 (Evaluation and Assessment in Software Engineering)</em></p></div>
+      <div class="row pub"><h3><a href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KdI47QgAAAAJ&citation_for_view=KdI47QgAAAAJ:u5HHmVD_uO8C" target="_blank" rel="noopener">Migration from multi channels to omni-channel: a multi-touchpoints approach in online retail shopping <span class="arr">↗</span></a></h3><span class="when mono">2019</span><p><b>H. Shamshiri</b></p></div>
+      <div class="row pub"><h3><a href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KdI47QgAAAAJ&citation_for_view=KdI47QgAAAAJ:YsMSGLbcyi4C" target="_blank" rel="noopener">Impact of incorporating AI tools on software sustainability among software developers <span class="arr">↗</span></a></h3><span class="when mono"></span><p>A. Hassan Russel, S. Haque, <b>H. Shamshiri</b>, J. Porras</p></div>
+      <a class="scholar mono" href="https://scholar.google.com/citations?user=KdI47QgAAAAJ&amp;hl=en" target="_blank" rel="noopener">all on google scholar ↗</a>
+    </div>
+  </section>
+
   <section id="education">
-    <div class="label mono"><b>03</b> / education</div>
+    <div class="label mono"><b>04</b> / education</div>
     <div>
       <div class="row"><h3>D.Sc. Software Engineering <span>· LUT University</span></h3><span class="when mono">2021–2026</span></div>
       <div class="row"><h3>M.Sc. Computer Science <span>· LUT University</span></h3><span class="when mono">2015–2019</span></div>
@@ -128,7 +155,7 @@
   </section>
 
   <section id="stack">
-    <div class="label mono"><b>04</b> / stack</div>
+    <div class="label mono"><b>05</b> / stack</div>
     <div class="stack">
       <div><h4 class="mono">languages</h4><p>Python · JavaScript · PHP</p></div>
       <div><h4 class="mono">web</h4><p>Django · Laravel · WordPress · HTML · CSS</p></div>
@@ -138,7 +165,7 @@
   </section>
 
   <section id="contact">
-    <div class="label mono"><b>05</b> / contact</div>
+    <div class="label mono"><b>06</b> / contact</div>
     <div>
       <p class="contact-big">Let’s build something.<br><a href="mailto:hatef.shamshiri@hotmail.com">Say hello →</a></p>
     </div>
